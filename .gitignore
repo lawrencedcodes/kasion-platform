@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# H2 database trace and runtime files
+*.trace.db
+*.mv.db
+
+# Maven build output
+target/
